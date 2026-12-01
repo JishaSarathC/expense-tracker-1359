@@ -1,12 +1,12 @@
-import { ArrowDown, ArrowUpRight, Github, Leaf, Layers3 } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Leaf, Layers3 } from 'lucide-react'
 
 const projectDetails = [
-  { label: 'Project name', value: 'Not provided' },
-  { label: 'Overview', value: 'Not provided' },
-  { label: 'Objective', value: 'Not provided' },
-  { label: 'Technologies used', value: 'Not provided' },
-  { label: 'Key features', value: 'Not provided' },
-  { label: 'Implementation', value: 'Not provided' },
+  { label: 'Project name', value: 'Expense Tracker' },
+  { label: 'Overview', value: 'Developed an expense management to track expenses and balance.' },
+  { label: 'Objective', value: 'Manage the Expenses and Wallet Balance' },
+  { label: 'Technologies used', value: 'React.js, JavaScript, CSS3.' },
+  { label: 'Key features', value: 'Add, Edit, Delete expenses, Real time balance update' },
+  { label: 'Implementation', value: 'Done' },
 ]
 
 function DetailRow({ label, value }: { label: string; value: string }) {
@@ -31,7 +31,7 @@ export default function Page() {
 
       <section className="hero" id="top" aria-labelledby="page-title">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-dot" /> PROJECT INFORMATION</p>
+          <p className="eyebrow"><span className="eyebrow-dot" /> PROJECT PORTFOLIO</p>
           <h1 id="page-title">A closer look at<br /><span>the work.</span></h1>
           <p className="hero-description">A place to understand the idea, the intent, and the details behind a project.</p>
           <a className="primary-link" href="#project-details">Discover the project <ArrowDown size={16} /></a>
@@ -52,18 +52,14 @@ export default function Page() {
           <p className="section-note">Everything you need to know,<br />all in one place.</p>
         </div>
         <div className="details-card">
-          <div className="card-heading"><span>PROJECT PROFILE</span><span className="status"><i /> INFORMATION NEEDED</span></div>
+          <div className="card-heading"><span>PROJECT PROFILE</span><span className="status"><i /> PROJECT OVERVIEW</span></div>
           <dl className="details-grid">
             {projectDetails.map((detail) => <DetailRow key={detail.label} {...detail} />)}
           </dl>
-          <div className="why-card">
-            <span className="why-icon"><Leaf size={19} /></span>
-            <div><p className="eyebrow">WHY IT MATTERS</p><p className="why-copy">Project impact details have not been provided yet.</p></div>
-          </div>
           <div className="links-row">
             <span className="links-label">EXPLORE FURTHER</span>
-            <span className="unavailable-link"><Github size={16} /> GitHub link not provided <ArrowUpRight size={14} /></span>
-            <span className="unavailable-link">Live demo link not provided <ArrowUpRight size={14} /></span>
+            <a className="unavailable-link" href="https://github.com/JishaSarathC/ExpenseTracker" target="_blank" rel="noopener noreferrer">GitHub repository <ArrowUpRight size={14} /></a>
+            <a className="unavailable-link" href="https://expense-tracker-alpha-six-ofmxz5xwic.vercel.app" target="_blank" rel="noopener noreferrer">View live demo <ArrowUpRight size={14} /></a>
           </div>
         </div>
       </section>
