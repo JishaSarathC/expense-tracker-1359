@@ -52,18 +52,14 @@ export default function Page() {
           <p className="section-note">Everything you need to know,<br />all in one place.</p>
         </div>
         <div className="details-card">
-          <div className="card-heading"><span>PROJECT PROFILE</span><span className="status"><i /> INFORMATION NEEDED</span></div>
+          <div className="card-heading"><span>PROJECT PROFILE</span><span className="status"><i /> PROJECT OVERVIEW</span></div>
           <dl className="details-grid">
             {projectDetails.map((detail) => <DetailRow key={detail.label} {...detail} />)}
           </dl>
-          <div className="why-card">
-            <span className="why-icon"><Leaf size={19} /></span>
-            <div><p className="eyebrow">WHY IT MATTERS</p><p className="why-copy">Project impact details have not been provided yet.</p></div>
-          </div>
           <div className="links-row">
             <span className="links-label">EXPLORE FURTHER</span>
-            <span className="unavailable-link">GitHub link not provided <ArrowUpRight size={14} /></span>
-            <span className="unavailable-link">Live demo link not provided <ArrowUpRight size={14} /></span>
+            <a className="unavailable-link" href="https://github.com/JishaSarathC/ExpenseTracker" target="_blank" rel="noopener noreferrer">GitHub repository <ArrowUpRight size={14} /></a>
+            <a className="unavailable-link" href="https://expense-tracker-alpha-six-ofmxz5xwic.vercel.app" target="_blank" rel="noopener noreferrer">View live demo <ArrowUpRight size={14} /></a>
           </div>
         </div>
       </section>
