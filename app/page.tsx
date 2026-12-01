@@ -31,7 +31,7 @@ export default function Page() {
 
       <section className="hero" id="top" aria-labelledby="page-title">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-dot" /> PROJECT INFORMATION</p>
+          <p className="eyebrow"><span className="eyebrow-dot" /> PROJECT PORTFOLIO</p>
           <h1 id="page-title">A closer look at<br /><span>the work.</span></h1>
           <p className="hero-description">A place to understand the idea, the intent, and the details behind a project.</p>
           <a className="primary-link" href="#project-details">Discover the project <ArrowDown size={16} /></a>
