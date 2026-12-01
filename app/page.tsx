@@ -1,12 +1,12 @@
 import { ArrowDown, ArrowUpRight, Leaf, Layers3 } from 'lucide-react'
 
 const projectDetails = [
-  { label: 'Project name', value: 'Project Portfolio' },
-  { label: 'Overview', value: 'Not provided' },
-  { label: 'Objective', value: 'Not provided' },
-  { label: 'Technologies used', value: 'Not provided' },
-  { label: 'Key features', value: 'Not provided' },
-  { label: 'Implementation', value: 'Not provided' },
+  { label: 'Project name', value: 'Expense Tracker' },
+  { label: 'Overview', value: 'Developed an expense management to track expenses and balance.' },
+  { label: 'Objective', value: 'Manage the Expenses and Wallet Balance' },
+  { label: 'Technologies used', value: 'React.js, JavaScript, CSS3.' },
+  { label: 'Key features', value: 'Add, Edit, Delete expenses, Real time balance update' },
+  { label: 'Implementation', value: 'Done' },
 ]
 
 function DetailRow({ label, value }: { label: string; value: string }) {
