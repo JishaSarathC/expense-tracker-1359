@@ -1,7 +1,7 @@
-import { ArrowDown, ArrowUpRight, Github, Leaf, Layers3 } from 'lucide-react'
+import { ArrowDown, ArrowUpRight, Leaf, Layers3 } from 'lucide-react'
 
 const projectDetails = [
-  { label: 'Project name', value: 'Not provided' },
+  { label: 'Project name', value: 'Project Portfolio' },
   { label: 'Overview', value: 'Not provided' },
   { label: 'Objective', value: 'Not provided' },
   { label: 'Technologies used', value: 'Not provided' },
@@ -62,7 +62,7 @@ export default function Page() {
           </div>
           <div className="links-row">
             <span className="links-label">EXPLORE FURTHER</span>
-            <span className="unavailable-link"><Github size={16} /> GitHub link not provided <ArrowUpRight size={14} /></span>
+            <span className="unavailable-link">GitHub link not provided <ArrowUpRight size={14} /></span>
             <span className="unavailable-link">Live demo link not provided <ArrowUpRight size={14} /></span>
           </div>
         </div>
